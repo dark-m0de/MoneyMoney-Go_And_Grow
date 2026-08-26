@@ -1,0 +1,12 @@
+# Local test harness credentials (Constitution Principle III / Security &
+# Credential Handling) -- must never be committed.
+.env
+
+# spec-kit
+.claude
+.specify/*
+!.specify/memory/
+.specify/memory/.constitution-template.json
+
+# macOS
+.DS_Store
