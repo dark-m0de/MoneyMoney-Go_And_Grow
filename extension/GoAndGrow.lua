@@ -416,3 +416,5 @@ function EndSession()
   session.connection = nil
   session.username = nil
 end
+
+-- SIGNATURE: MCwCFDhtqCZ6zSbdo69Wb6X7H3almIgJAhQ0D/OrCJ7zXFGMwNyGt6ur4mGQSg==
